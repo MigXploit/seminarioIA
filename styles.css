@@ -1,0 +1,128 @@
+:root {
+  --vet-primary: #1f7a6e;
+  --vet-primary-dark: #165c53;
+  --vet-soft: #eef7f5;
+  --vet-accent: #f4a261;
+  --vet-accent-soft: #fef3ea;
+  --vet-text: #1f2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--vet-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+section {
+  scroll-margin-top: 76px;
+}
+
+.text-vet {
+  color: var(--vet-primary) !important;
+}
+
+.bg-vet-soft {
+  background-color: var(--vet-soft) !important;
+}
+
+.text-accent {
+  color: #d97724 !important;
+}
+
+.bg-accent-soft {
+  background-color: var(--vet-accent-soft) !important;
+}
+
+.btn-vet {
+  background-color: var(--vet-primary);
+  border-color: var(--vet-primary);
+  color: #ffffff;
+}
+
+.btn-vet:hover,
+.btn-vet:focus {
+  background-color: var(--vet-primary-dark);
+  border-color: var(--vet-primary-dark);
+  color: #ffffff;
+}
+
+.btn-outline-vet {
+  border-color: var(--vet-primary);
+  color: var(--vet-primary);
+}
+
+.btn-outline-vet:hover,
+.btn-outline-vet:focus {
+  background-color: var(--vet-primary);
+  border-color: var(--vet-primary);
+  color: #ffffff;
+}
+
+.brand-icon {
+  width: 36px;
+  height: 36px;
+  font-size: 1.1rem;
+}
+
+.hero-section {
+  background: linear-gradient(135deg, #ffffff 0%, var(--vet-soft) 100%);
+}
+
+.hero-svg {
+  max-height: 260px;
+}
+
+.section-header {
+  max-width: 640px;
+}
+
+.icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+
+.service-card,
+.team-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover,
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(31, 122, 110, 0.12) !important;
+}
+
+.appointment-card {
+  border-left: 4px solid var(--vet-primary) !important;
+  background-color: #ffffff;
+}
+
+.appointment-notes {
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.75rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--vet-primary);
+  box-shadow: 0 0 0 0.25rem rgba(31, 122, 110, 0.18);
+}

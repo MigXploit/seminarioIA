@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Veterinaria Patitas Felices</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2 fw-bold text-vet" href="#">
+        <span class="brand-icon d-inline-flex align-items-center justify-content-center rounded-circle bg-vet-soft text-vet">
+          <i class="bi bi-heart-pulse-fill"></i>
+        </span>
+        <span>Patitas Felices</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Mostrar menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item">
+            <a class="nav-link" href="#servicios">Servicios</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#equipo">Equipo</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#citas">Citas</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-vet rounded-pill px-4" href="#citas">Agendar Cita</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="badge rounded-pill bg-vet-soft text-vet px-3 py-2 mb-3 fw-semibold">
+            <i class="bi bi-shield-plus me-1"></i> Urgencias 24/7
+          </span>
+          <h1 class="display-5 fw-bold lh-sm mb-3">
+            Cuidamos la salud y felicidad de tu mascota
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Atención veterinaria integral con cariño, diagnóstico oportuno y especialistas dedicados al bienestar de perros, gatos y pequeñas especies.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mb-4">
+            <a href="#citas" class="btn btn-vet btn-lg rounded-pill px-4">
+              <i class="bi bi-calendar2-check me-2"></i>Agendar Cita
+            </a>
+            <a href="#servicios" class="btn btn-outline-vet btn-lg rounded-pill px-4">
+              Ver Servicios
+            </a>
+          </div>
+          <div class="row g-3 pt-2 border-top">
+            <div class="col-4">
+              <div class="h4 fw-bold text-vet mb-0">+2,500</div>
+              <small class="text-secondary">Pacientes atendidos</small>
+            </div>
+            <div class="col-4">
+              <div class="h4 fw-bold text-vet mb-0">10+</div>
+              <small class="text-secondary">Años de experiencia</small>
+            </div>
+            <div class="col-4">
+              <div class="h4 fw-bold text-vet mb-0">24/7</div>
+              <small class="text-secondary">Emergencias</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card border-0 shadow-lg rounded-4 overflow-hidden hero-card">
+            <div class="p-4 bg-vet-soft text-center">
+              <svg class="img-fluid hero-svg" viewBox="0 0 420 280" role="img" aria-label="Ilustración de clínica veterinaria con mascota y corazón">
+                <rect x="20" y="20" width="380" height="240" rx="24" fill="#ffffff"/>
+                <circle cx="210" cy="128" r="78" fill="#eef7f5"/>
+                <!-- Medical Cross -->
+                <rect x="308" y="42" width="52" height="52" rx="14" fill="#1f7a6e"/>
+                <rect x="329" y="54" width="10" height="28" rx="3" fill="#ffffff"/>
+                <rect x="320" y="63" width="28" height="10" rx="3" fill="#ffffff"/>
+                <!-- Cute Dog Silhouette -->
+                <ellipse cx="165" cy="145" rx="42" ry="38" fill="#f4a261"/>
+                <ellipse cx="132" cy="126" rx="14" ry="26" transform="rotate(-15 132 126)" fill="#d9823b"/>
+                <ellipse cx="198" cy="126" rx="14" ry="26" transform="rotate(15 198 126)" fill="#d9823b"/>
+                <circle cx="151" cy="138" r="4.5" fill="#1f2937"/>
+                <circle cx="179" cy="138" r="4.5" fill="#1f2937"/>
+                <ellipse cx="165" cy="153" rx="14" ry="11" fill="#fde8d4"/>
+                <ellipse cx="165" cy="149" rx="6" ry="4.5" fill="#1f2937"/>
+                <path d="M159 158 Q165 164 171 158" stroke="#1f2937" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <!-- Cute Cat Silhouette -->
+                <ellipse cx="255" cy="154" rx="33" ry="30" fill="#1f7a6e"/>
+                <polygon points="227,134 233,106 250,126" fill="#165c53"/>
+                <polygon points="283,134 277,106 260,126" fill="#165c53"/>
+                <circle cx="244" cy="149" r="4" fill="#ffffff"/>
+                <circle cx="266" cy="149" r="4" fill="#ffffff"/>
+                <polygon points="251,157 259,157 255,162" fill="#f4a261"/>
+                <path d="M249 165 Q255 170 261 165" stroke="#ffffff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+                <!-- Heart & Paw accents -->
+                <path d="M90 88 C90 79 102 79 102 88 C102 79 114 79 114 88 C114 98 102 106 102 106 C102 106 90 98 90 88 Z" fill="#f4a261"/>
+                <rect x="85" y="205" width="250" height="22" rx="11" fill="#eef7f5"/>
+                <text x="210" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#165c53">
+                  Cuidado profesional y trato amable
+                </text>
+              </svg>
+            </div>
+            <div class="card-footer bg-white border-top p-3 p-sm-4">
+              <div class="row g-3 text-center text-sm-start">
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-2">
+                    <i class="bi bi-clock-fill text-vet fs-5"></i>
+                    <div>
+                      <div class="small fw-semibold">Horario Regular</div>
+                      <div class="small text-secondary">Lun - Sáb: 8:30 AM - 7:00 PM</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-sm-6">
+                  <div class="d-flex align-items-center justify-content-center justify-content-sm-start gap-2">
+                    <i class="bi bi-telephone-fill text-accent fs-5"></i>
+                    <div>
+                      <div class="small fw-semibold">Línea de Urgencias</div>
+                      <div class="small text-secondary">+52 (55) 1234-5678</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Servicios Section -->
+    <section id="servicios" class="py-5 bg-light">
+      <div class="container py-lg-3">
+        <div class="text-center mx-auto mb-4 section-header">
+          <span class="text-vet fw-semibold text-uppercase small">Nuestros Servicios</span>
+          <h2 class="fw-bold mt-1">Atención especializada para cada etapa</h2>
+          <p class="text-secondary mb-0">Explora nuestras áreas médicas y de bienestar. Selecciona un servicio para agendar directamente.</p>
+        </div>
+
+        <div class="d-flex flex-wrap justify-content-center gap-2 mb-4" role="group" aria-label="Filtrar servicios por categoría">
+          <button type="button" class="btn btn-vet rounded-pill px-3 filter-btn active" data-filter="all">Todos</button>
+          <button type="button" class="btn btn-outline-vet rounded-pill px-3 filter-btn" data-filter="medicina">Medicina</button>
+          <button type="button" class="btn btn-outline-vet rounded-pill px-3 filter-btn" data-filter="bienestar">Bienestar</button>
+          <button type="button" class="btn btn-outline-vet rounded-pill px-3 filter-btn" data-filter="urgencias">Urgencias</button>
+        </div>
+
+        <div class="row g-4" id="servicesGrid">
+          <div class="col-md-6 col-lg-4 service-item" data-category="medicina">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-vet-soft text-vet">
+                    <i class="bi bi-clipboard2-pulse fs-4"></i>
+                  </div>
+                  <span class="badge bg-vet-soft text-vet rounded-pill px-3 py-2">$25</span>
+                </div>
+                <h3 class="h5 fw-bold">Consulta General</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Revisión física completa, control de peso, signos vitales y orientación nutricional personalizada.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Consulta General">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="medicina">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-vet-soft text-vet">
+                    <i class="bi bi-shield-check fs-4"></i>
+                  </div>
+                  <span class="badge bg-vet-soft text-vet rounded-pill px-3 py-2">$20</span>
+                </div>
+                <h3 class="h5 fw-bold">Vacunación y Desparasitación</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Esquemas preventivos actualizados para cachorros y adultos, con cartilla médica de seguimiento.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Vacunación y Desparasitación">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="urgencias">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-vet-soft text-vet">
+                    <i class="bi bi-hospital fs-4"></i>
+                  </div>
+                  <span class="badge bg-vet-soft text-vet rounded-pill px-3 py-2">Según evaluación</span>
+                </div>
+                <h3 class="h5 fw-bold">Cirugía y Hospitalización</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Quirófano equipado, anestesia monitoreada y cuidados postoperatorios con vigilancia continua.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Cirugía y Hospitalización">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="bienestar">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-vet-soft text-vet">
+                    <i class="bi bi-scissors fs-4"></i>
+                  </div>
+                  <span class="badge bg-vet-soft text-vet rounded-pill px-3 py-2">$18</span>
+                </div>
+                <h3 class="h5 fw-bold">Peluquería y Baño</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Baño medicado o estético, corte de uñas, limpieza de oídos y cepillado suave sin estrés.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Peluquería y Baño">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="medicina">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-vet-soft text-vet">
+                    <i class="bi bi-stars fs-4"></i>
+                  </div>
+                  <span class="badge bg-vet-soft text-vet rounded-pill px-3 py-2">$35</span>
+                </div>
+                <h3 class="h5 fw-bold">Odontología Veterinaria</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Limpieza dental ultrasónica, prevención de sarro y evaluación de encías para una mejor calidad de vida.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Odontología Veterinaria">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 service-item" data-category="urgencias">
+            <div class="card h-100 border-0 shadow-sm rounded-4 service-card">
+              <div class="card-body p-4 d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-start mb-3">
+                  <div class="icon-circle bg-accent-soft text-accent">
+                    <i class="bi bi-activity fs-4"></i>
+                  </div>
+                  <span class="badge bg-accent-soft text-accent rounded-pill px-3 py-2">Atención inmediata</span>
+                </div>
+                <h3 class="h5 fw-bold">Urgencias 24/7</h3>
+                <p class="text-secondary small flex-grow-1">
+                  Respuesta rápida ante accidentes, intoxicaciones o malestares agudos en cualquier momento del día.
+                </p>
+                <button type="button" class="btn btn-outline-vet rounded-pill mt-2 select-service-btn" data-service="Urgencias 24/7">
+                  Agendar este servicio
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Equipo Section -->
+    <section id="equipo" class="py-5">
+      <div class="container py-lg-3">
+        <div class="text-center mx-auto mb-5 section-header">
+          <span class="text-vet fw-semibold text-uppercase small">Nuestro Equipo</span>
+          <h2 class="fw-bold mt-1">Veterinarios apasionados por su bienestar</h2>
+          <p class="text-secondary mb-0">Profesionales certificados que combinan experiencia clínica con trato cercano.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4 team-card">
+              <div class="team-avatar mx-auto mb-3 bg-vet-soft text-vet fw-bold">
+                SR
+              </div>
+              <h3 class="h5 fw-bold mb-1">Dra. Sofía Ramírez</h3>
+              <p class="text-vet small fw-semibold mb-2">Medicina Interna</p>
+              <p class="text-secondary small mb-0">
+                Especialista en diagnóstico clínico y seguimiento de pacientes crónicos con enfoque preventivo.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4 team-card">
+              <div class="team-avatar mx-auto mb-3 bg-vet-soft text-vet fw-bold">
+                MV
+              </div>
+              <h3 class="h5 fw-bold mb-1">Dr. Mateo Vargas</h3>
+              <p class="text-vet small fw-semibold mb-2">Cirugía Veterinaria</p>
+              <p class="text-secondary small mb-0">
+                Más de 9 años de experiencia en cirugía de tejidos blandos y manejo de urgencias traumatológicas.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4 team-card">
+              <div class="team-avatar mx-auto mb-3 bg-accent-soft text-accent fw-bold">
+                CT
+              </div>
+              <h3 class="h5 fw-bold mb-1">Dra. Camila Torres</h3>
+              <p class="text-vet small fw-semibold mb-2">Cuidado Preventivo y Dermatología</p>
+              <p class="text-secondary small mb-0">
+                Dedicada al control dermatológico, nutrición clínica y acompañamiento de cachorros desde sus primeros meses.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Citas Section -->
+    <section id="citas" class="py-5 bg-light">
+      <div class="container py-lg-3">
+        <div class="text-center mx-auto mb-5 section-header">
+          <span class="text-vet fw-semibold text-uppercase small">Reserva en Línea</span>
+          <h2 class="fw-bold mt-1">Agenda tu próxima visita</h2>
+          <p class="text-secondary mb-0">Completa el formulario y administra tus citas programadas al instante.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm rounded-4">
+              <div class="card-body p-4 p-md-5">
+                <h3 class="h5 fw-bold mb-4">
+                  <i class="bi bi-calendar-plus text-vet me-2"></i>Datos de la cita
+                </h3>
+                <form id="appointmentForm" class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="ownerName" class="form-label fw-medium">Nombre del dueño</label>
+                      <input type="text" class="form-control" id="ownerName" placeholder="Ej. Laura Mendoza" required>
+                      <div class="invalid-feedback">Ingresa el nombre del dueño.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="ownerPhone" class="form-label fw-medium">Teléfono</label>
+                      <input type="tel" class="form-control" id="ownerPhone" placeholder="Ej. 55 9876 5432" required>
+                      <div class="invalid-feedback">Ingresa un número de teléfono válido.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="petName" class="form-label fw-medium">Nombre de la mascota</label>
+                      <input type="text" class="form-control" id="petName" placeholder="Ej. Max" required>
+                      <div class="invalid-feedback">Ingresa el nombre de tu mascota.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="petType" class="form-label fw-medium">Especie</label>
+                      <select class="form-select" id="petType" required>
+                        <option value="" selected disabled>Selecciona una especie...</option>
+                        <option value="Perro">Perro</option>
+                        <option value="Gato">Gato</option>
+                        <option value="Ave">Ave</option>
+                        <option value="Conejo">Conejo</option>
+                        <option value="Otro">Otro</option>
+                      </select>
+                      <div class="invalid-feedback">Selecciona la especie de tu mascota.</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="service" class="form-label fw-medium">Servicio</label>
+                      <select class="form-select" id="service" required>
+                        <option value="" selected disabled>Selecciona un servicio...</option>
+                        <option value="Consulta General">Consulta General</option>
+                        <option value="Vacunación y Desparasitación">Vacunación y Desparasitación</option>
+                        <option value="Cirugía y Hospitalización">Cirugía y Hospitalización</option>
+                        <option value="Peluquería y Baño">Peluquería y Baño</option>
+                        <option value="Odontología Veterinaria">Odontología Veterinaria</option>
+                        <option value="Urgencias 24/7">Urgencias 24/7</option>
+                      </select>
+                      <div class="invalid-feedback">Selecciona un servicio veterinario.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="appointmentDate" class="form-label fw-medium">Fecha</label>
+                      <input type="date" class="form-control" id="appointmentDate" required>
+                      <div class="invalid-feedback">Selecciona una fecha válida.</div>
+                    </div>
+
+                    <div class="col-md-6">
+                      <label for="appointmentTime" class="form-label fw-medium">Hora</label>
+                      <select class="form-select" id="appointmentTime" required>
+                        <option value="" selected disabled>Selecciona un horario...</option>
+                        <option value="09:00">09:00 AM</option>
+                        <option value="10:30">10:30 AM</option>
+                        <option value="12:00">12:00 PM</option>
+                        <option value="14:30">02:30 PM</option>
+                        <option value="16:00">04:00 PM</option>
+                        <option value="17:30">05:30 PM</option>
+                      </select>
+                      <div class="invalid-feedback">Selecciona una hora disponible.</div>
+                    </div>
+
+                    <div class="col-12">
+                      <label for="notes" class="form-label fw-medium">Notas adicionales <span class="text-secondary fw-normal">(opcional)</span></label>
+                      <textarea class="form-control" id="notes" rows="3" placeholder="Síntomas, alergias o comentarios relevantes..."></textarea>
+                    </div>
+
+                    <div class="col-12 pt-2">
+                      <button type="submit" class="btn btn-vet btn-lg w-100 rounded-pill">
+                        <i class="bi bi-check-circle me-2"></i>Confirmar Cita
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <h3 class="h5 fw-bold mb-0">
+                    <i class="bi bi-journal-medical text-vet me-2"></i>Citas Programadas
+                  </h3>
+                  <span id="appointmentsCount" class="badge rounded-pill bg-vet-soft text-vet px-3 py-2">0</span>
+                </div>
+                <p class="small text-secondary mb-3">
+                  Tus citas se guardan automáticamente en este navegador.
+                </p>
+                <div id="appointmentsList" class="d-flex flex-column gap-3">
+                  <!-- Renderizado dinámico con JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-5">
+      <div class="container py-lg-2">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-circle bg-vet-soft text-vet flex-shrink-0">
+                  <i class="bi bi-geo-alt fs-4"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Dirección</h3>
+                  <p class="text-secondary small mb-0">Av. Los Robles 245, Col. Jardines<br>Ciudad de México</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-circle bg-vet-soft text-vet flex-shrink-0">
+                  <i class="bi bi-clock fs-4"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Horarios de Atención</h3>
+                  <p class="text-secondary small mb-0">Lun - Sáb: 8:30 AM - 7:00 PM<br>Urgencias: Abierto 24 horas</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4 p-4">
+              <div class="d-flex align-items-start gap-3">
+                <div class="icon-circle bg-accent-soft text-accent flex-shrink-0">
+                  <i class="bi bi-envelope-paper fs-4"></i>
+                </div>
+                <div>
+                  <h3 class="h6 fw-bold mb-1">Teléfono y Correo</h3>
+                  <p class="text-secondary small mb-0">+52 (55) 1234-5678<br>hola@patitasfelices.vet</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+      <div class="d-flex align-items-center gap-2">
+        <i class="bi bi-heart-pulse-fill text-accent"></i>
+        <span class="fw-semibold">Clínica Veterinaria Patitas Felices</span>
+      </div>
+      <small class="text-white-50">&copy; 2026 Todos los derechos reservados.</small>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast align-items-center text-bg-dark border-0 rounded-3 shadow" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="toastMessage">Acción completada.</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+</html>
